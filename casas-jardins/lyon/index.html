@@ -38,33 +38,37 @@
 .sec-head .lead{margin-top:14px}
 
 /* plantas */
+.condicoes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:32px}
+.condicoes>div{background:var(--ouro);color:var(--carvao);padding:20px 20px 18px}
+.condicoes b{display:block;font:700 18px/1.25 'Montserrat',sans-serif}
+.condicoes span{display:block;margin-top:4px;font-size:13px;color:#2b2b2b}
+@media(max-width:900px){.condicoes{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.condicoes{grid-template-columns:1fr}}
 .plantas{display:grid;gap:28px}
-.planta{display:grid;grid-template-columns:1.05fr 1fr;background:var(--grafite);border:1px solid var(--linha)}
-.planta-img{position:relative;background:#fff;display:flex;align-items:center;justify-content:center;padding:18px;min-height:420px}
-.planta-img img{max-height:620px;width:auto;object-fit:contain}
-.planta-img span{position:absolute;right:14px;bottom:14px;background:rgba(17,19,21,.85);color:var(--champ-claro);font:600 11px 'Montserrat',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px}
-.planta .corpo{padding:36px 34px;display:flex;flex-direction:column}
+.planta{display:grid;grid-template-columns:1.55fr 1fr;background:var(--grafite);border:1px solid var(--linha)}
+.planta-img{order:2;position:relative;background:#fff;display:flex;align-items:center;justify-content:center;padding:16px;border-left:1px solid var(--linha)}
+.planta-img img{max-height:420px;width:auto;object-fit:contain}
+.planta-img span{position:absolute;right:12px;bottom:12px;background:rgba(17,19,21,.85);color:var(--champ-claro);font:600 11px 'Montserrat',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px}
+.planta .corpo{padding:34px 34px;display:flex;flex-direction:column}
 .tipo{font:600 11px 'Montserrat',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--champ)}
 .planta h3{font-size:26px;margin:6px 0 14px}
-.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
 .tags span{font:600 12px 'Montserrat',sans-serif;padding:6px 12px;border:1px solid var(--linha);color:#d9d6d0}
 .tags .pronto{background:var(--marfim);color:var(--carvao);border-color:transparent}
 .tags .ouro{background:var(--ouro);color:var(--carvao);border-color:transparent}
-.lista{list-style:none;margin-bottom:24px}
-.lista li{position:relative;padding:6px 0 6px 24px;font-size:15px;color:#e6e2db}
-.lista li::before{content:"";position:absolute;left:2px;top:13px;width:11px;height:6px;border-left:2px solid var(--champ);border-bottom:2px solid var(--champ);transform:rotate(-45deg)}
-.sim{background:var(--carvao);border:1px solid var(--champ);padding:22px 22px 18px;margin-bottom:22px}
-.sim h4{font:600 12px 'Montserrat',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--champ);margin-bottom:14px}
-.sim h4 small{display:block;margin-top:4px;font:500 12px 'Manrope',sans-serif;letter-spacing:0;text-transform:none;color:#8f8b85}
-.sim-total small{display:block;font-size:12px;color:#a7a39c}
-.sim-total b{font:700 26px 'Montserrat',sans-serif;color:#fff}
-.sim dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin:16px 0 14px;padding-top:14px;border-top:1px solid var(--linha)}
-.sim dt{font-size:12px;color:#a7a39c}
-.sim dd{font:600 15px 'Montserrat',sans-serif;color:#fff}
+.sim{background:var(--carvao);border:1px solid var(--champ);padding:24px 24px 18px;margin-bottom:22px}
+.sim-grande{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}
+.sim-grande small{display:block;font:600 12px 'Montserrat',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--champ)}
+.sim-grande b{display:block;font:700 32px/1.15 'Montserrat',sans-serif;color:#fff;margin:4px 0 4px;white-space:nowrap}
+.sim-grande span{display:block;font-size:13px;color:#d6d2cb}
+.sim-resto{margin:16px 0 10px;padding-top:14px;border-top:1px solid var(--linha);font-size:13px;color:#a7a39c}
 .ver-sim{font:600 13px 'Montserrat',sans-serif;color:var(--champ-claro)}
+.lista{list-style:none;margin-bottom:24px;columns:2;column-gap:24px}
+.lista li{position:relative;padding:5px 0 5px 22px;font-size:14px;color:#cfcbc4;break-inside:avoid}
+.lista li::before{content:"";position:absolute;left:2px;top:11px;width:10px;height:5px;border-left:2px solid var(--champ);border-bottom:2px solid var(--champ);transform:rotate(-45deg)}
 .planta .btn{margin-top:auto;justify-content:center}
-@media(max-width:900px){.planta{grid-template-columns:1fr}.planta-img{min-height:0}.planta-img img{max-height:440px}.planta .corpo{padding:28px 22px}}
-@media(max-width:420px){.sim dl{grid-template-columns:1fr}}
+@media(max-width:900px){.planta{grid-template-columns:1fr}.planta-img{border-left:0;border-top:1px solid var(--linha)}.planta-img img{max-height:320px}.planta .corpo{padding:28px 22px}}
+@media(max-width:600px){.sim-grande{grid-template-columns:1fr}.sim-grande b{font-size:30px}.lista{columns:1}.sim{padding:20px 18px 16px}}
 
 /* condomínio */
 .cond-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:40px}
@@ -135,14 +139,14 @@
     <h1>Jardins <em>Lyon</em>: casas prontas para morar.</h1>
     <p class="lead">Mude sem esperar pela obra. Casa térrea ou sobrado, sempre com 3 suítes, em um condomínio horizontal com muita natureza, esporte, lazer e segurança para toda a família.</p>
     <div class="acoes">
-      <a class="btn btn-ouro" href="#plantas">Ver as 3 plantas</a>
+      <a class="btn btn-ouro" href="#plantas">Ver as condições</a>
       <a class="btn btn-linha" data-wa="Olá, Jonas! Quero conhecer o Jardins Lyon e ver os lotes disponíveis.">Falar com o Jonas</a>
     </div>
     <div class="dados">
       <div><b>Pronto</b>para morar</div>
       <div><b>3 plantas</b>térrea e sobrados</div>
       <div><b>166 a 200 m²</b>de área residencial</div>
-      <div><b>3 suítes</b>em todas as plantas</div>
+      <div><b>Entrada parcelada</b>e veículo na entrada</div>
       <div><b>360 meses</b>plano progressivo</div>
     </div>
   </div>
@@ -151,9 +155,15 @@
 <section id="plantas">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="eyebrow">As plantas</span>
-      <h2>Três opções de casa no Jardins Lyon.</h2>
-      <p class="lead">Clique na planta para ampliar. Cada simulação é um exemplo para um lote específico; os valores mudam conforme o lote, a planta e a fachada escolhidos.</p>
+      <span class="eyebrow">Condições de pagamento</span>
+      <h2>Facilidade para sair do aluguel e mudar já.</h2>
+      <p class="lead">Veja quanto fica cada uma das 3 casas. Cada simulação é um exemplo para um lote específico; os valores mudam conforme o lote, a planta e a fachada escolhidos. Clique na planta para ampliar.</p>
+    </div>
+    <div class="condicoes rv">
+      <div><b>Entrada parcelada</b><span>para caber no seu bolso</span></div>
+      <div><b>Veículo na entrada</b><span>seu carro ajuda a dar a entrada</span></div>
+      <div><b>Permuta até 40%</b><span>de carro e imóvel, sob análise</span></div>
+      <div><b>Saldo em 360 meses</b><span>plano progressivo, 6,99% a.a. + IPCA</span></div>
     </div>
     <div class="plantas">
       <article class="planta rv" id="terrea" data-galeria>
@@ -162,18 +172,15 @@
           <span class="tipo">Térrea</span>
           <h3>Casa térrea · 3 suítes</h3>
           <div class="tags"><span class="pronto">Pronto para morar</span><span class="ouro">172 m²</span><span>3 suítes</span></div>
-          <ul class="lista"><li>Tudo em um só piso, com 3 suítes</li><li>Suíte master com closet</li><li>Cozinha integrada ao gourmet e à sala de TV</li><li>Deck, lavabo, área de serviço e varal</li><li>Garagem</li></ul>
           <div class="sim">
-            <h4>Exemplo de simulação <small>Quadra 17, lote 12 · lote de 292,63 m²</small></h4>
-            <div class="sim-total"><small>Valor total (lote, casa e fachada)</small><b>R$ 1.762.582,25</b></div>
-            <dl>
-              <div><dt>Entrada</dt><dd>R$ 176.258,23</dd></div>
-              <div><dt>Mensais a partir de</dt><dd>R$ 5.194,77</dd></div>
-              <div><dt>30 balões de</dt><dd>R$ 44.064,56</dd></div>
-              <div><dt>Prazo e taxa</dt><dd>360 meses · 6,99% a.a. + IPCA</dd></div>
-            </dl>
+            <div class="sim-grande">
+              <div><small>Entrada</small><b>R$ 176.258,23</b><span>parcelada e com seu veículo na entrada</span></div>
+              <div><small>Mensais a partir de</small><b>R$ 5.194,77</b><span>360 meses · 6,99% a.a. + IPCA</span></div>
+            </div>
+            <p class="sim-resto">+ 30 balões de R$ 44.064,56 · valor total R$ 1.762.582,25<br>Exemplo para Quadra 17, lote 12 · lote de 292,63 m²</p>
             <a class="ver-sim" href="/casas-jardins/lyon/img/sim-terrea.jpg" data-lb="Simulação · Casa térrea · 3 suítes · Quadra 17, lote 12">Ver a simulação completa →</a>
           </div>
+          <ul class="lista"><li>Tudo em um só piso, com 3 suítes</li><li>Suíte master com closet</li><li>Cozinha integrada ao gourmet e à sala de TV</li><li>Deck, lavabo, área de serviço e varal</li><li>Garagem</li></ul>
           <a class="btn btn-ouro" data-wa="Olá, Jonas! Tenho interesse na casa Casa térrea · 3 suítes (172 m²) do Jardins Lyon. Pode me passar os lotes disponíveis e uma simulação?">Quero simular esta planta</a>
         </div>
       </article>
@@ -183,18 +190,15 @@
           <span class="tipo">Sobrado</span>
           <h3>Sobrado · 3 suítes</h3>
           <div class="tags"><span class="pronto">Pronto para morar</span><span class="ouro">166 m²</span><span>3 suítes</span></div>
-          <ul class="lista"><li>3 suítes no pavimento superior</li><li>Suíte master com closet</li><li>Estar e jantar integrados à cozinha</li><li>Varanda e deck voltados para o quintal</li><li>Garagem, lavabo, área de serviço e pátio descoberto</li></ul>
           <div class="sim">
-            <h4>Exemplo de simulação <small>Quadra 07, lote 24 · lote de 222,22 m²</small></h4>
-            <div class="sim-total"><small>Valor total (lote, casa e fachada)</small><b>R$ 1.777.863,60</b></div>
-            <dl>
-              <div><dt>Entrada</dt><dd>R$ 177.786,36</dd></div>
-              <div><dt>Mensais a partir de</dt><dd>R$ 5.239,81</dd></div>
-              <div><dt>30 balões de</dt><dd>R$ 44.446,59</dd></div>
-              <div><dt>Prazo e taxa</dt><dd>360 meses · 6,99% a.a. + IPCA</dd></div>
-            </dl>
+            <div class="sim-grande">
+              <div><small>Entrada</small><b>R$ 177.786,36</b><span>parcelada e com seu veículo na entrada</span></div>
+              <div><small>Mensais a partir de</small><b>R$ 5.239,81</b><span>360 meses · 6,99% a.a. + IPCA</span></div>
+            </div>
+            <p class="sim-resto">+ 30 balões de R$ 44.446,59 · valor total R$ 1.777.863,60<br>Exemplo para Quadra 07, lote 24 · lote de 222,22 m²</p>
             <a class="ver-sim" href="/casas-jardins/lyon/img/sim-3suites.jpg" data-lb="Simulação · Sobrado · 3 suítes · Quadra 07, lote 24">Ver a simulação completa →</a>
           </div>
+          <ul class="lista"><li>3 suítes no pavimento superior</li><li>Suíte master com closet</li><li>Estar e jantar integrados à cozinha</li><li>Varanda e deck voltados para o quintal</li><li>Garagem, lavabo, área de serviço e pátio descoberto</li></ul>
           <a class="btn btn-ouro" data-wa="Olá, Jonas! Tenho interesse na casa Sobrado · 3 suítes (166 m²) do Jardins Lyon. Pode me passar os lotes disponíveis e uma simulação?">Quero simular esta planta</a>
         </div>
       </article>
@@ -204,18 +208,15 @@
           <span class="tipo">Sobrado</span>
           <h3>Sobrado · 4 quartos, sendo 3 suítes</h3>
           <div class="tags"><span class="pronto">Pronto para morar</span><span class="ouro">200 m²</span><span>3 suítes</span></div>
-          <ul class="lista"><li>3 suítes e sala íntima no pavimento superior</li><li>Suíte master com closet de 12 m²</li><li>Estar e jantar de 40 m², com cozinha de 17 m²</li><li>Deck voltado para o quintal</li><li>Garagem coberta de 23 m², lavabo e área de serviço</li></ul>
           <div class="sim">
-            <h4>Exemplo de simulação <small>Quadra 17, lote 10 · lote de 300,88 m²</small></h4>
-            <div class="sim-total"><small>Valor total (lote, casa e fachada)</small><b>R$ 1.972.998,22</b></div>
-            <dl>
-              <div><dt>Entrada</dt><dd>R$ 197.299,82</dd></div>
-              <div><dt>Mensais a partir de</dt><dd>R$ 5.814,91</dd></div>
-              <div><dt>30 balões de</dt><dd>R$ 49.324,96</dd></div>
-              <div><dt>Prazo e taxa</dt><dd>360 meses · 6,99% a.a. + IPCA</dd></div>
-            </dl>
+            <div class="sim-grande">
+              <div><small>Entrada</small><b>R$ 197.299,82</b><span>parcelada e com seu veículo na entrada</span></div>
+              <div><small>Mensais a partir de</small><b>R$ 5.814,91</b><span>360 meses · 6,99% a.a. + IPCA</span></div>
+            </div>
+            <p class="sim-resto">+ 30 balões de R$ 49.324,96 · valor total R$ 1.972.998,22<br>Exemplo para Quadra 17, lote 10 · lote de 300,88 m²</p>
             <a class="ver-sim" href="/casas-jardins/lyon/img/sim-4quartos.jpg" data-lb="Simulação · Sobrado · 4 quartos, sendo 3 suítes · Quadra 17, lote 10">Ver a simulação completa →</a>
           </div>
+          <ul class="lista"><li>3 suítes e sala íntima no pavimento superior</li><li>Suíte master com closet de 12 m²</li><li>Estar e jantar de 40 m², com cozinha de 17 m²</li><li>Deck voltado para o quintal</li><li>Garagem coberta de 23 m², lavabo e área de serviço</li></ul>
           <a class="btn btn-ouro" data-wa="Olá, Jonas! Tenho interesse na casa Sobrado · 4 quartos, sendo 3 suítes (200 m²) do Jardins Lyon. Pode me passar os lotes disponíveis e uma simulação?">Quero simular esta planta</a>
         </div>
       </article>
@@ -310,7 +311,7 @@
       <h4>Navegação</h4>
       <ul><li><a href="/">Início</a></li><li><a href="/casas-jardins/">Casas Jardins</a></li><li><a href="/#oportunidades">Outras oportunidades</a></li></ul>
     </div>
-    <p class="legal">Jonas Luís de Oliveira Santos · CRECI/GO 26.442 · CNAI 57.879 · Goiânia - GO.<br>Jardins Lyon, Condomínios Horizontais Jardins. Simulações são exemplos para lotes específicos, no plano progressivo em 360 meses; valores variam conforme lote, planta, fachada e data, e podem ser alterados sem aviso. Fotos do condomínio, plantas humanizadas, implantação e mapa conforme material de divulgação, meramente ilustrativos. Disponibilidade, valores e condições sujeitos a alteração sem aviso. Permuta sujeita à análise da incorporadora. Imagens meramente ilustrativas.</p>
+    <p class="legal">Jonas Luís de Oliveira Santos · CRECI/GO 26.442 · CNAI 57.879 · Goiânia - GO.<br>Jardins Lyon, Condomínios Horizontais Jardins. Simulações são exemplos para lotes específicos, no plano progressivo em 360 meses; parcelamento da entrada e veículo na entrada sujeitos à análise; valores variam conforme lote, planta, fachada e data, e podem ser alterados sem aviso. Fotos do condomínio, plantas humanizadas, implantação e mapa conforme material de divulgação, meramente ilustrativos. Disponibilidade, valores e condições sujeitos a alteração sem aviso. Permuta sujeita à análise da incorporadora. Imagens meramente ilustrativas.</p>
   </div>
 </footer>
 
